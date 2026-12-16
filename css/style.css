@@ -11872,9 +11872,9 @@ footer,
 
 
 
-.ekdanta-footer-contact {
+/* .ekdanta-footer-contact {
     padding: 36px 32px;
-}
+} */
 
 .ekdanta-footer-contact small {
     display: inline-block;
@@ -14604,7 +14604,7 @@ html,
    }
 
    .site-header.header-style-1 #mobile-side-drawer {
-      top: 14px;
+      top: 30px;
       right: 12px;
    }
 
